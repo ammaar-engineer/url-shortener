@@ -1,0 +1,5 @@
+ini adalah link nya untuk verifikasi token
+di backend nya: https://www.googleapis.com/oauth2/v3/userinfo
+masukan token dari client untuk diverifikasi pada headers
+
+untuk client nya akan menggunakan useGoogleLogin dari react-google-oauth
